@@ -1,0 +1,23 @@
+---
+layout: project
+title: Fluid Mechanical Dissection
+order: 3
+description: Course project placeholder
+technologies: [OneNote]
+image: /assets/images/rocketlaunch.png
+permalink: /fluid-mechanical-dissection/
+---
+
+<div class="project-content">
+  <section class="project-section">
+    <h2>Project Description:</h2>
+    <p>Content coming soon for this project.</p>
+  </section>
+
+  <section class="project-section">
+    <h3>Project Image:</h3>
+    <div class="project-image-container">
+      <img src="{{ "/assets/images/rocketlaunch.png" | relative_url }}" alt="Fluid Mechanical Dissection cover" class="project-design-image" />
+    </div>
+  </section>
+</div>
