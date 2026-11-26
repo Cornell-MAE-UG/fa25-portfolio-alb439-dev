@@ -3,13 +3,19 @@ layout: project
 title: De Laval Nozzle Simulator
 order: 4
 description: Interactive simulation of compressible flow through a De Laval nozzle
-technologies: [HTML, CSS, JavaScript]
+technologies: [HTML, CSS, JavaScript, Claude, ChatGPT]
 image: /assets/images/rocketlaunch.png
 imagealt: Rocket launching, used as the De Laval nozzle simulator cover image
 permalink: /de-laval-nozzle-simulator/
 ---
 
 <div class="project-content">
+  <section class="project-section">
+    <h2>Nozzle Lab 2.0 – Interactive Compressible Flow Simulator</h2>
+    <p>Developed as a personal project to explore compressible fluid mechanics and aerospace propulsion through interactive computational modeling. The simulator combines an unsteady quasi-1D Euler solver inside a de Laval nozzle with an axisymmetric 2D Euler solver for the exhaust plume, featuring live controls and Mach, pressure, temperature, and Schlieren visualizations.</p>
+    <p>I developed the project concept, defined the engineering requirements, and led its iterative design, testing, and refinement. Claude and ChatGPT assisted with code generation and debugging throughout development. My goal was to turn concepts from fluid mechanics coursework into an interactive tool for exploring nozzle flow, shock waves, and propulsion phenomena.</p>
+  </section>
+
   <section class="project-section">
     <h2>Interactive Simulator</h2>
     <p>Explore compressible flow, shock waves, and rocket exhaust in this interactive De Laval nozzle simulation. Adjust the gas and flow conditions, and observe how the nozzle responds.</p>

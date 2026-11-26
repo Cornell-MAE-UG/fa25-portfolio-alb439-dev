@@ -4,7 +4,7 @@ title: Fluid Mechanical Dissection
 order: 3
 description: Course project placeholder
 technologies: [OneNote]
-image: /assets/images/rocketlaunch.png
+image: /assets/images/enginepic.png
 permalink: /fluid-mechanical-dissection/
 ---
 
@@ -17,7 +17,7 @@ permalink: /fluid-mechanical-dissection/
   <section class="project-section">
     <h3>Project Image:</h3>
     <div class="project-image-container">
-      <img src="{{ "/assets/images/rocketlaunch.png" | relative_url }}" alt="Fluid Mechanical Dissection cover" class="project-design-image" />
+      <img src="{{ "/assets/images/enginepic.png" | relative_url }}" alt="Engine assembly for the fluid mechanical dissection project" class="project-design-image" />
     </div>
   </section>
 </div>
