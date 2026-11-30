@@ -2,7 +2,7 @@
 layout: project
 title: Fluid Mechanical Dissection
 order: 3
-description: Course project placeholder
+description: We are taking apart a Honda weed whacker
 technologies: [OneNote]
 image: /assets/images/enginepic.png
 permalink: /fluid-mechanical-dissection/
@@ -11,7 +11,7 @@ permalink: /fluid-mechanical-dissection/
 <div class="project-content">
   <section class="project-section">
     <h2>Project Description:</h2>
-    <p>Content coming soon for this project.</p>
+    <p>We are taking apart a Honda weed whacker</p>
   </section>
 
   <section class="project-section">
