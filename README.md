@@ -76,7 +76,7 @@ No need to keep the `< >` brackets. They are just there to indicate placeholders
 - Refer to the Jekyll Markdown documentation for other formatting tips
 
 ### CV
-- `assets/CV.pdf`: Replace this placeholder with your own PDF CV.
+- `assets/content/CV.pdf`: Replace this placeholder with your own PDF CV. Store project PDFs and HTML files in `assets/content/`.
 - You can either edit or delete the placeholder CV markdown text.
 
 ### Color Schemes

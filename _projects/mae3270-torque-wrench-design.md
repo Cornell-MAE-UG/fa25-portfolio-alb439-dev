@@ -6,7 +6,7 @@ description: Mechanical design project featuring a torque wrench
 technologies: [Mechanical Design]
 image: /assets/images/materialspic.png
 imagealt: Materials and components used in the MAE3270 torque wrench design project
-file: /assets/MAE3270 Torque Wrench Design.pdf
+file: /assets/content/MAE3270 Torque Wrench Design.pdf
 permalink: /mae3270-torque-wrench-design/
 ---
 
