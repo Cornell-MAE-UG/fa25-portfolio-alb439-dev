@@ -21,4 +21,31 @@ permalink: /fluid-mechanical-dissection/
       <img src="{{ "/assets/images/enginepic.png" | relative_url }}" alt="Engine assembly for the fluid mechanical dissection project" class="project-design-image" />
     </div>
   </section>
+
+  <section class="project-section">
+    <h2>Project Videos:</h2>
+    <h3>FMD Analysis</h3>
+    <div class="project-video-container">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/rWN6RVg6UTc"
+        title="FMD Analysis"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <h3>Teardown Video</h3>
+    <div class="project-video-container project-video-container--short">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/2gmz9P0vBZY"
+        title="Teardown Video"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
 </div>
