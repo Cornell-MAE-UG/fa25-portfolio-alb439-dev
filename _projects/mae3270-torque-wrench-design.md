@@ -3,7 +3,7 @@ layout: project
 title: MAE3270 Torque Wrench Design
 order: 6
 description: Mechanical design project featuring a torque wrench
-technologies: [Mechanical Design]
+technologies: [Fusion 360, Ansys, GrantaEDU, MATLAB]
 image: /assets/images/materialspic.png
 imagealt: Materials and components used in the MAE3270 torque wrench design project
 file: /assets/content/MAE3270finalHW.pdf
