@@ -1,0 +1,36 @@
+---
+layout: project
+title: Internal Combustion Engine Lab
+order: 6
+description: Interactive exploration of combustion engine configurations and fluid mechanics
+technologies: [Claude]
+image: /assets/images/v8pic.png
+imagealt: V8 engine used as the internal combustion engine lab cover image
+permalink: /internal-combustion-engine-lab/
+---
+
+<div class="project-content">
+  <section class="project-section">
+    <h2>Internal Combustion Engine Lab – Interactive Engine Explorer</h2>
+    <p>This project grew from my interest in exploring different kinds of combustion engines and creating a space to play around with them. The lab provides an interactive view of engine configurations, moving components, combustion cycles, and the fluid mechanics that connect them.</p>
+    <p>I designed the project around hands-on experimentation with inline, V-type, radial, and rotary engine concepts. It is also an opportunity to connect mechanical motion, thermodynamics, airflow, fuel delivery, and exhaust behavior to the four-stroke cycle and gearbox mechanics.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>Interactive Simulator</h2>
+    <p>Explore piston motion, crankshaft motion, valve timing, combustion, gear shifting, and engine sound across several engine configurations.</p>
+    <p><a href="{{ '/assets/content/Internal%20Combustion%20Engine%20Lab.html' | relative_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Engine Lab in a New Tab</a></p>
+    <iframe
+      src="{{ '/assets/content/Internal%20Combustion%20Engine%20Lab.html' | relative_url }}"
+      title="Interactive internal combustion engine lab"
+      width="100%"
+      height="1100"
+      loading="lazy"
+      style="border: 1px solid #ddd; border-radius: 8px;">
+    </iframe>
+  </section>
+
+  <section class="project-section">
+    <p>I vibecoded this project with Claude, using it to develop and refine the interactive engine simulation.</p>
+  </section>
+</div>
